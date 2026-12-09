@@ -4,6 +4,8 @@ import pitiupi.models.Messages.Message;
 
 public class BatalhaMessage extends Message {
 
+    private static final long serialVersionUID = 1L;
+
     public enum Tipo {
         CONVITE,
         ACEITE,

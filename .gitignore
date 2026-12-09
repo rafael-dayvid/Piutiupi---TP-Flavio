@@ -10,3 +10,9 @@
 /plugins/mpchat/out/
 /plugins/mpchat/dist/
 /.pitiupi/
+
+build/
+dist/
+.pitiupi/
+*.class
+*.jar
